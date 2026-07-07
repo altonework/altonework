@@ -1,98 +1,118 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=AltOne%20Work&fontSize=60&fontAlignY=35&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20Laravel%20%7C%20Vue.js%20%7C%20Flutter%20%7C%20Android&descAlignY=55">
+
+# AltOne Work
+
+**Full-stack developer building private operational systems**
+
+Laravel, Vue.js, Flutter, and Android projects for inventory, logistics, access control, safety reporting, task management, secure file workflows, and mobile field operations.
+
+<a href="mailto:altonework@gmail.com">
+  <img src="https://img.shields.io/badge/Email-altonework%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email altonework@gmail.com">
+</a>
+
 </div>
 
-<p align="center">
-  <a href="mailto:altonework@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/altonework"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
-
 ---
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> About Me
+## Private Work Snapshot
 
-Passionate full-stack developer with expertise in building robust management systems, mobile applications, and secure enterprise solutions. I specialize in the **Laravel** ecosystem paired with modern **Vue.js** frontends, and I also develop cross-platform mobile apps with **Flutter** and native **Android** applications.
+My GitHub work is private, so this profile is based on the local private repositories in `D:\Softwares` instead of public repository stats.
 
----
+- **17 local private project folders reviewed**
+- **Laravel-heavy backend portfolio** across Laravel 10, 11, and 12
+- **Bilingual EN/AR systems** with RTL-aware interfaces
+- **Operational workflows** for inventory, procurement, attendance, tasks, safety reports, gate movement, and secure file sharing
+- **Mobile apps** built with Flutter and native Android/Kotlin
+- **Security-minded features** including RBAC, permission scopes, audit logs, encrypted/private file workflows, and classified access boundaries
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25"> Tech Stack
+## Core Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-  <img src="https://img.shields.io/badge/PrimeVue-41B883?style=for-the-badge&logo=vuedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white">
-</p>
+### Backend
 
----
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-10%20%7C%2011%20%7C%2012-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL%20%2F%20MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-tests-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> GitHub Analytics
+### Frontend
 
-<p align="center">
-  <a href="https://github.com/altonework">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=altonework&count_private=true&show_icons=true&theme=radical&hide_border=true&include_all_commits=true">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altonework&layout=compact&theme=radical&hide_border=true&count_private=true">
-  </a>
-</p>
+![Vue.js](https://img.shields.io/badge/Vue.js-3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5%20%7C%206%20%7C%207-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3%20%7C%204-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![PrimeVue](https://img.shields.io/badge/PrimeVue-3-41B883?style=flat-square&logo=vuedotjs&logoColor=white)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=altonework&theme=redical&hide_border=true&area=true&custom_title=Contribution%20Graph">
-</p>
+### Mobile
 
----
+![Flutter](https://img.shields.io/badge/Flutter-Android%20%7C%20iOS-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-native-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
-## <img src="https://media.giphy.com/media/jSKBmKkxf2x6V0k1hZ/giphy.gif" width="25"> Projects
+### Tools And Libraries
 
-### Laravel / PHP
+![PHPUnit](https://img.shields.io/badge/PHPUnit-11-366488?style=flat-square&logo=php&logoColor=white)
+![Laravel Pint](https://img.shields.io/badge/Laravel_Pint-PSR--12-F9322C?style=flat-square&logo=laravel&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-Android-02303A?style=flat-square&logo=gradle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-| Project | Description |
-|---------|-------------|
-| **Armament Inventory Control System** | Full-featured inventory management for armament tracking |
-| **Armament Management System** | Comprehensive armament lifecycle management platform |
-| **Attendance Management System** | Employee attendance tracking and reporting system |
-| **Courses Management System** | Educational course and curriculum management platform |
-| **Employee Task Management System** | Task assignment, tracking, and productivity management |
-| **ESNAD** | Enterprise document and records management solution |
-| **Gate Control System** | Security gate access management with Vue.js SPA frontend |
-| **Gate Control System (Blade)** | Gate management with server-side rendered Laravel Blade UI |
-| **Inventory Control System** | Full-scale inventory and stock management system |
-| **Inventory Management System** | Lightweight inventory tracking and management solution |
-| **Safety Information Management System** | Workplace safety data and incident management platform |
-| **Secure File Sharing System** | Encrypted file sharing with access control and audit logging |
-| **Sport Inventory Control System** | Sports equipment and asset inventory management |
+## Portfolio
 
-### Mobile Apps
+### Laravel Systems
 
-| Project | Platform | Description |
-|---------|----------|-------------|
-| **Quran Majeed** | Flutter | Cross-platform Quran reading and study application |
-| **BasePass** | Android | Native Android application for secure credential management |
+| Project | Stack | Focus |
+| --- | --- | --- |
+| **ESNAD** | Laravel 12, PHP 8.2, MySQL, Tailwind 4, Vite 7, Bootstrap, jQuery | Bilingual supply-chain and inventory command system with procurement, repair orders, armament visibility scopes, custom RBAC, audit logs, PDF/CSV reporting |
+| **Employee Task Management System** | Laravel 12, PHP 8.2, MySQL, Bootstrap, DataTables, Chart.js | Bilingual task creation, assignment, progress tracking, department hierarchy, activity audit trail, PDF and Excel reports |
+| **Safety Information Management System** | Laravel 12, PHP 8.2, MySQL, Tailwind 4, Bootstrap, jQuery | Aviation safety reports, AOR/HRT/GOR workflows, lookup tables, custom fields, granular permissions, bilingual RTL UI |
+| **Secure File Sharing System** | Laravel 12, PHP 8.2, MySQL, AdminLTE, Bootstrap, Tailwind 4 | Secure department-based file manager with security classifications, sharing rules, audit logs, PDF/Office merging, Python and LibreOffice tooling |
+| **Attendance Management System** | Laravel 12, PHP 8.2, MySQL, AdminLTE, Bootstrap, Tailwind 4 | Attendance tracking and reporting with PDF and Excel export support |
+| **Courses Management System** | Laravel 12, PHP 8.2, AdminLTE, Bootstrap, Tailwind 4 | Course and curriculum management workflows |
+| **Gate Control System Blade** | Laravel 10, PHP 8.1, Sanctum, Spatie Permission | Server-rendered gate access management and permission-controlled workflows |
 
-### Full-Stack / Monorepo
+### Inventory And Asset Platforms
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| **Gate Control System (Monorepo)** | Vue 3 + Laravel | Modern SPA with Vite, Tailwind CSS, PrimeVue, Keycloak SSO |
+| Project | Stack | Focus |
+| --- | --- | --- |
+| **Armament Inventory Control System Full** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | Armament inventory and asset tracking |
+| **Armament Management System Clean** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | Clean armament asset-management variant |
+| **Armament Management System Full** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | Full armament lifecycle and inventory-management variant |
+| **Inventory Control System Full** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | Full-scale inventory and stock management |
+| **Inventory Management System** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | General inventory tracking and asset management |
+| **Sport Inventory Control System Full** | Laravel 11, PHP 8.2, Snipe-IT base, AdminLTE, Bootstrap 3 | Sports equipment and asset inventory control |
 
----
+### Vue And SPA Work
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> Let's Connect
+| Project | Stack | Focus |
+| --- | --- | --- |
+| **Gate Control System** | Laravel 10, Vue 3, Vite 5, Tailwind 3, PrimeVue 3, Sanctum, Spatie Permission | SPA-oriented gate control system with rich Vue components, reporting, charts, PDF tooling, and permission management |
 
-<p align="center">
-  <a href="mailto:altonework@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/altonework"><img src="https://img.shields.io/badge/Follow%20Me-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+### Mobile Applications
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer">
-</div>
+| Project | Stack | Focus |
+| --- | --- | --- |
+| **Quran Majeed** | Flutter, Dart 3, SQLite, shared preferences, Android/iOS targets | Quran reader with Indo-Pak, Uthmanic, Naskh, and Saleem fonts, Urdu translation, bookmarks, reading modes, synchronized audio, bundled or remote audio modes |
+| **BasePass** | Kotlin 2.1, Jetpack Compose, Material 3, Room, Hilt, Gradle, Android API 23+ | Gate-pass and employee movement app with base/gate selection, entry/exit workflows, visitor management, QR badges, CSV import/export, backup/restore, and local Room database |
+
+### Tooling
+
+| Project | Focus |
+| --- | --- |
+| **User Guide Manual Generator** | Local documentation/user-guide generation tooling used alongside the private application portfolio |
+
+## What I Build Well
+
+- Internal business systems with real operational workflows
+- Bilingual English/Arabic interfaces with RTL support
+- Role and permission systems with scoped data access
+- Audit-aware CRUD, reporting, exports, and dashboard experiences
+- Laravel monoliths that are practical to deploy and maintain
+- Mobile apps with offline-first local data, structured state, and polished native workflows
+
+## Contact
+
+For collaboration or private repository access:
+
+**altonework@gmail.com**
+
